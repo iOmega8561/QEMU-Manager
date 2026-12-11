@@ -24,6 +24,7 @@ import Foundation
     case arm
     case x86_64
     case i386
+    case loongarch64
     case ppc64
     case ppc
     case riscv64
@@ -50,21 +51,22 @@ import Foundation
 
     var description: String {
         switch self {
-        case .aarch64:  "aarch64"
-        case .arm:      "arm"
-        case .x86_64:   "x86_64"
-        case .i386:     "i386"
-        case .ppc64:    "ppc64"
-        case .ppc:      "ppc"
-        case .riscv64:  "riscv64"
-        case .riscv32:  "riscv32"
-        case .sparc64:  "sparc64"
-        case .sparc:    "sparc"
-        case .mips64:   "mips64"
-        case .mips:     "mips"
-        case .mips64el: "mips64el"
-        case .mipsel:   "mipsel"
-        case .m68k:     "m68k"
+        case .aarch64:     "aarch64"
+        case .arm:         "arm"
+        case .x86_64:      "x86_64"
+        case .i386:        "i386"
+        case .loongarch64: "loongarch64"
+        case .ppc64:       "ppc64"
+        case .ppc:         "ppc"
+        case .riscv64:     "riscv64"
+        case .riscv32:     "riscv32"
+        case .sparc64:     "sparc64"
+        case .sparc:       "sparc"
+        case .mips64:      "mips64"
+        case .mips:        "mips"
+        case .mips64el:    "mips64el"
+        case .mipsel:      "mipsel"
+        case .m68k:        "m68k"
         }
     }
 }

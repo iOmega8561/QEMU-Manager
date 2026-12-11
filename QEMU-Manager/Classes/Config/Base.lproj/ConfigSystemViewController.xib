@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="24412" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25408" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
     <dependencies>
         <deployment identifier="macosx"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="24412"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25408"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -52,6 +52,7 @@
                                         <menuItem title="ARM 32-bits (arm)" id="e7D-Na-RrR"/>
                                         <menuItem title="Intel 64-bits (x86_64)" id="s2N-NO-ATd"/>
                                         <menuItem title="Intel 32-bits (i386)" id="Ymc-kA-Hij"/>
+                                        <menuItem title="LoongArch 64-bits (loongarch64)" id="qyC-lX-xRf" userLabel="LoongArch 64-bits (loongarch64)"/>
                                         <menuItem title="PPC 64-bits (ppc64)" id="7eU-S8-4Xu"/>
                                         <menuItem title="PPC 32-bits (ppc)" id="os7-U2-4gb"/>
                                         <menuItem title="RISC-V 64-bits (riscv64)" id="jAZ-LQ-jBF"/>
@@ -330,7 +331,7 @@
                             </connections>
                         </textField>
                         <stepper horizontalHuggingPriority="750" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="b03-5T-1PD">
-                            <rect key="frame" x="460" y="19" width="20" height="26"/>
+                            <rect key="frame" x="460" y="19" width="20" height="24"/>
                             <stepperCell key="cell" continuous="YES" alignment="left" maxValue="100" id="UgV-JI-dwQ"/>
                             <connections>
                                 <binding destination="-2" name="maxValue" keyPath="self.maxCores" id="KM8-yC-xGg"/>
@@ -427,6 +428,6 @@
         </customView>
     </objects>
     <resources>
-        <image name="NSStopProgressFreestandingTemplate" width="19" height="19"/>
+        <image name="NSStopProgressFreestandingTemplate" width="20" height="20"/>
     </resources>
 </document>
