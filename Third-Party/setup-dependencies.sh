@@ -147,6 +147,7 @@ if [ ! -d "QEMU" ]; then
         --enable-slirp \
         --enable-vnc \
         --disable-zstd \
+        --disable-pvg \
         --disable-strip
     
     merge_lipo_universal "QEMU"
