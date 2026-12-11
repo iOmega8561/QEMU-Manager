@@ -30,10 +30,11 @@ $GLIB_PKG:\
 $LIBSLIRP_PKG"
 
 # QEMU SETTINGS
-QEMU_UPSTREAM="https://download.qemu.org/qemu-10.1.2.tar.xz"
+QEMU_UPSTREAM="https://download.qemu.org/qemu-11.1.4.tar.xz"
 QEMU_TARGETS="aarch64-softmmu,\
 arm-softmmu,\
 i386-softmmu,\
+loongarch64-softmmu,\
 m68k-softmmu,\
 ppc-softmmu,\
 ppc64-softmmu,\
